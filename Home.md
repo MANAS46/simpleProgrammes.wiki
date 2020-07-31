@@ -1,3 +1,5 @@
+TechMojo
+========
 Find the top 10 trending hashtags on twitter. You can write a standalone java class(es) / interfaces as deemed to be fit. 
 Assumptions & notes : 
 1) A tweet is a text being input by tweeters. 
